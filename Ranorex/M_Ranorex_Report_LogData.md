@@ -1,0 +1,32 @@
+# Report.LogData Method (ReportLevel, String, Object)
+
+> **Summary:** Logs a data message.
+
+
+| | ReportLogData Method (ReportLevel, String, Object) |
+|---|---|
+
+ 
+> **Summary:** Logs a data message.
+ Namespace: Ranorex 
+ Assembly: Ranorex.Core (in Ranorex.Core.dll) Version: 10.7.0+git.0745daae Syntax 
+```csharp
+C#VBCopypublic static void LogData(
+	ReportLevel level,
+	string category,
+	Object data
+)Public Shared Sub LogData ( 
+	level As ReportLevel,
+	category As String,
+	data As Object
+)
+```
+
+ 
+#### Parameters
+ level Type: Ranorex ReportLevel 
+ The reporting level of the message. category Type: System String 
+ The category name. data Type: System Object 
+ The data object to log. Remarks Note that this is not support by all loggers, nor are all data types supported. See Also 
+#### Reference
+ Report Class LogData Overload Ranorex Namespace

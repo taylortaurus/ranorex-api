@@ -1,0 +1,68 @@
+# RanorexCoreException Class
+
+> **Summary:** Exception representing errors in the Ranorex core.
+
+
+| | RanorexCoreException Class |
+|---|---|
+
+ 
+> **Summary:** Exception representing errors in the Ranorex core.
+ Inheritance Hierarchy System Object 
+ System Exception 
+ Ranorex RanorexException 
+ Ranorex.Core RanorexCoreException 
+ Namespace: Ranorex.Core 
+ Assembly: Ranorex.Core (in Ranorex.Core.dll) Version: 10.7.0+git.0745daae Syntax 
+```csharp
+C#VBCopy[SerializableAttribute]
+public class RanorexCoreException : RanorexException<SerializableAttribute>
+Public Class RanorexCoreException
+	Inherits RanorexException
+```
+
+ 
+The RanorexCoreException type exposes the following members.
+ Constructors 
+| | Name | Description |
+|---|---|---|
+| | [RanorexCoreException ](M_Ranorex_Core_RanorexCoreException__ctor.md) | Creates a new Ranorex core exception. |
+| | [RanorexCoreException(String)](M_Ranorex_Core_RanorexCoreException__ctor_2.md) | Creates a new Ranorex core exception. |
+| | [RanorexCoreException(SerializationInfo, StreamingContext)](M_Ranorex_Core_RanorexCoreException__ctor_1.md) | Initializes a new instance of the [RanorexException](../Ranorex/T_Ranorex_RanorexException.md) class. |
+| | [RanorexCoreException(String, Exception)](M_Ranorex_Core_RanorexCoreException__ctor_3.md) | Creates a new Ranorex core exception. |
+
+ Top Properties 
+| | Name | Description |
+|---|---|---|
+| | [Data](https://docs.microsoft.com/dotnet/api/system.exception.data#System_Exception_Data) | Gets a collection of key/value pairs that provide additional user-defined information about the exception. (Inherited from [Exception](https://docs.microsoft.com/dotnet/api/system.exception).) |
+| | [HelpLink](https://docs.microsoft.com/dotnet/api/system.exception.helplink#System_Exception_HelpLink) | Gets or sets a link to the help file associated with this exception. (Inherited from [Exception](https://docs.microsoft.com/dotnet/api/system.exception).) |
+| | [HResult](https://docs.microsoft.com/dotnet/api/system.exception.hresult#System_Exception_HResult) | Gets or sets HRESULT, a coded numerical value that is assigned to a specific exception. (Inherited from [Exception](https://docs.microsoft.com/dotnet/api/system.exception).) |
+| | [InnerException](https://docs.microsoft.com/dotnet/api/system.exception.innerexception#System_Exception_InnerException) | Gets the [Exception](https://docs.microsoft.com/dotnet/api/system.exception) instance that caused the current exception. (Inherited from [Exception](https://docs.microsoft.com/dotnet/api/system.exception).) |
+| | [Message](https://docs.microsoft.com/dotnet/api/system.exception.message#System_Exception_Message) | Gets a message that describes the current exception. (Inherited from [Exception](https://docs.microsoft.com/dotnet/api/system.exception).) |
+| | [MetaInfos](../Ranorex/P_Ranorex_RanorexException_MetaInfos.md) | Gets or sets a dictionary containing report meta infos for this exception. (Inherited from [RanorexException](../Ranorex/T_Ranorex_RanorexException.md).) |
+| | [Source](https://docs.microsoft.com/dotnet/api/system.exception.source#System_Exception_Source) | Gets or sets the name of the application or the object that causes the error. (Inherited from [Exception](https://docs.microsoft.com/dotnet/api/system.exception).) |
+| | [StackTrace](https://docs.microsoft.com/dotnet/api/system.exception.stacktrace#System_Exception_StackTrace) | Gets a string representation of the immediate frames on the call stack. (Inherited from [Exception](https://docs.microsoft.com/dotnet/api/system.exception).) |
+| | [TargetSite](https://docs.microsoft.com/dotnet/api/system.exception.targetsite#System_Exception_TargetSite) | Gets the method that throws the current exception. (Inherited from [Exception](https://docs.microsoft.com/dotnet/api/system.exception).) |
+
+ Top Methods 
+| | Name | Description |
+|---|---|---|
+| | [Equals](https://docs.microsoft.com/dotnet/api/system.object.equals#System_Object_Equals_System_Object_) | Determines whether the specified object is equal to the current object. (Inherited from [Object](https://docs.microsoft.com/dotnet/api/system.object).) |
+| | [Finalize](https://docs.microsoft.com/dotnet/api/system.object.finalize#System_Object_Finalize) | Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection. (Inherited from [Object](https://docs.microsoft.com/dotnet/api/system.object).) |
+| | [GetBaseException](https://docs.microsoft.com/dotnet/api/system.exception.getbaseexception#System_Exception_GetBaseException) | When overridden in a derived class, returns the [Exception](https://docs.microsoft.com/dotnet/api/system.exception) that is the root cause of one or more subsequent exceptions. (Inherited from [Exception](https://docs.microsoft.com/dotnet/api/system.exception).) |
+| | [GetHashCode](https://docs.microsoft.com/dotnet/api/system.object.gethashcode#System_Object_GetHashCode) | Serves as the default hash function. (Inherited from [Object](https://docs.microsoft.com/dotnet/api/system.object).) |
+| | [GetObjectData](../Ranorex/M_Ranorex_RanorexException_GetObjectData.md) | When overridden in a derived class, sets the [SerializationInfo](https://docs.microsoft.com/dotnet/api/system.runtime.serialization.serializationinfo) with information about the exception. (Inherited from [RanorexException](../Ranorex/T_Ranorex_RanorexException.md).) |
+| | [GetReportMetadata](../Ranorex/M_Ranorex_RanorexException_GetReportMetadata.md) | Gets the report metadata. (Inherited from [RanorexException](../Ranorex/T_Ranorex_RanorexException.md).) |
+| | [GetType](https://docs.microsoft.com/dotnet/api/system.exception.gettype#System_Exception_GetType) | Gets the runtime type of the current instance. (Inherited from [Exception](https://docs.microsoft.com/dotnet/api/system.exception).) |
+| | [MemberwiseClone](https://docs.microsoft.com/dotnet/api/system.object.memberwiseclone#System_Object_MemberwiseClone) | Creates a shallow copy of the current [Object](https://docs.microsoft.com/dotnet/api/system.object). (Inherited from [Object](https://docs.microsoft.com/dotnet/api/system.object).) |
+| | [SetMetaInfos](../Ranorex/M_Ranorex_RanorexException_SetMetaInfos.md) | Sets the report meta data for this exception instance. (Inherited from [RanorexException](../Ranorex/T_Ranorex_RanorexException.md).) |
+| | [ToString](https://docs.microsoft.com/dotnet/api/system.exception.tostring#System_Exception_ToString) | Creates and returns a string representation of the current exception. (Inherited from [Exception](https://docs.microsoft.com/dotnet/api/system.exception).) |
+
+ Top Events 
+| | Name | Description |
+|---|---|---|
+| | [SerializeObjectState](https://docs.microsoft.com/dotnet/api/system.exception.serializeobjectstate) | Occurs when an exception is serialized to create an exception state object that contains serialized data about the exception. (Inherited from [Exception](https://docs.microsoft.com/dotnet/api/system.exception).) |
+
+ Top Remarks This type should only be used by the core, and not by plugins. See Also 
+#### Reference
+ Ranorex.Core Namespace

@@ -1,0 +1,28 @@
+# AppletTag.Object Property
+
+> **Summary:** The 'object' attribute of the element.
+
+
+| | AppletTagObject Property |
+|---|---|
+
+ 
+> **Summary:** The 'object' attribute of the element.
+ Namespace: Ranorex 
+ Assembly: Ranorex.Plugin.Web (in Ranorex.Plugin.Web.dll) Version: 10.7.0+git.0745daae Syntax 
+```csharp
+C#VBCopypublic virtual string Object { get; set; }Public Overridable Property Object As String
+	Get
+	Set
+```
+
+ 
+#### Property Value
+ Type: String Exceptions 
+| Exception | Condition |
+|---|---|
+| [SetAttributeFailedException](T_Ranorex_SetAttributeFailedException.md) | Thrown if setting the attribute value failed. |
+
+ See Also 
+#### Reference
+ AppletTag Class Ranorex Namespace

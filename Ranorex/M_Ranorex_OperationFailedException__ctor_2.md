@@ -1,0 +1,29 @@
+# OperationFailedException Constructor (String, Element)
+
+> **Summary:** Creates a new instance.
+
+
+| | OperationFailedException Constructor (String, Element) |
+|---|---|
+
+ 
+> **Summary:** Creates a new instance.
+ Namespace: Ranorex 
+ Assembly: Ranorex.Core (in Ranorex.Core.dll) Version: 10.7.0+git.0745daae Syntax 
+```csharp
+C#VBCopypublic OperationFailedException(
+	string name,
+	Element element
+)Public Sub New ( 
+	name As String,
+	element As Element
+)
+```
+
+ 
+#### Parameters
+ name Type: System String 
+ The name of the operation. element Type: Ranorex.Core Element 
+ The element for which the operation failed. See Also 
+#### Reference
+ OperationFailedException Class OperationFailedException Overload Ranorex Namespace

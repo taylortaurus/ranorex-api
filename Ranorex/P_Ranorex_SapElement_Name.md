@@ -1,0 +1,22 @@
+# SapElement.Name Property
+
+> **Summary:** The name of the SAP component.
+
+
+| | SapElementName Property |
+|---|---|
+
+ 
+> **Summary:** The name of the SAP component.
+ Namespace: Ranorex 
+ Assembly: Ranorex.Plugin.Sap (in Ranorex.Plugin.Sap.dll) Version: 10.7.0+git.0745daae Syntax 
+```csharp
+C#VBCopypublic virtual string Name { get; }Public Overridable ReadOnly Property Name As String
+	Get
+```
+
+ 
+#### Property Value
+ Type: String See Also 
+#### Reference
+ SapElement Class Ranorex Namespace

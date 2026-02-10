@@ -1,0 +1,22 @@
+# MobileDevice.ActiveApplication Property
+
+> **Summary:** The currently running application on the device.
+
+
+| | MobileDeviceActiveApplication Property |
+|---|---|
+
+ 
+> **Summary:** The currently running application on the device.
+ Namespace: Ranorex 
+ Assembly: Ranorex.Plugin.Mobile (in Ranorex.Plugin.Mobile.dll) Version: 10.7.0+git.0745daae Syntax 
+```csharp
+C#VBCopypublic virtual string ActiveApplication { get; }Public Overridable ReadOnly Property ActiveApplication As String
+	Get
+```
+
+ 
+#### Property Value
+ Type: String See Also 
+#### Reference
+ MobileDevice Class Ranorex Namespace

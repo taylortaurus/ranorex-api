@@ -1,0 +1,83 @@
+# Ranorex.Core.Repository Namespace
+
+**[查看命名空间文档](N_Ranorex_Core_Repository.md)**
+
+[返回上一级: Ranorex.Core](../Ranorex.Core/)
+
+## 类和类型 (2)
+
+- [Ranorex_Core_Repository_RepoGenBaseFolder](T_Ranorex_Core_Repository_RepoGenBaseFolder.md) - The base class for all generated repository folder classes.
+- [Ranorex_Core_Repository_RepoItemInfo](T_Ranorex_Core_Repository_RepoItemInfo.md) - Contains information about a RepositoryItem.
+
+## 方法 (29)
+
+### Core (29)
+- [Repository_RepoGenBaseFolder_GetFolderElement](M_Ranorex_Core_Repository_RepoGenBaseFolder_GetFolderElement.md)
+- [Repository_RepoGenBaseFolder_GetMetaInfos](M_Ranorex_Core_Repository_RepoGenBaseFolder_GetMetaInfos.md)
+- [Repository_RepoGenBaseFolder_ToString](M_Ranorex_Core_Repository_RepoGenBaseFolder_ToString.md)
+- [Repository_RepoGenBaseFolder__ctor](M_Ranorex_Core_Repository_RepoGenBaseFolder__ctor.md)
+- [Repository_RepoGenBaseFolder__ctor_1](M_Ranorex_Core_Repository_RepoGenBaseFolder__ctor_1.md)
+- [Repository_RepoGenBaseFolder__ctor_2](M_Ranorex_Core_Repository_RepoGenBaseFolder__ctor_2.md)
+- [Repository_RepoGenBaseFolder__ctor_3](M_Ranorex_Core_Repository_RepoGenBaseFolder__ctor_3.md)
+- [Repository_RepoItemInfo_CreateAdapter__1](M_Ranorex_Core_Repository_RepoItemInfo_CreateAdapter__1.md)
+- [Repository_RepoItemInfo_CreateAdapter__1_1](M_Ranorex_Core_Repository_RepoItemInfo_CreateAdapter__1_1.md)
+- [Repository_RepoItemInfo_CreateAdapters__1](M_Ranorex_Core_Repository_RepoItemInfo_CreateAdapters__1.md)
+- [Repository_RepoItemInfo_CreateAdapters__1_1](M_Ranorex_Core_Repository_RepoItemInfo_CreateAdapters__1_1.md)
+- [Repository_RepoItemInfo_Exists](M_Ranorex_Core_Repository_RepoItemInfo_Exists.md)
+- [Repository_RepoItemInfo_Exists_1](M_Ranorex_Core_Repository_RepoItemInfo_Exists_1.md)
+- [Repository_RepoItemInfo_Exists__1](M_Ranorex_Core_Repository_RepoItemInfo_Exists__1.md)
+- [Repository_RepoItemInfo_Exists__1_1](M_Ranorex_Core_Repository_RepoItemInfo_Exists__1_1.md)
+- [Repository_RepoItemInfo_FindAdapter__1](M_Ranorex_Core_Repository_RepoItemInfo_FindAdapter__1.md)
+- [Repository_RepoItemInfo_GetImage](M_Ranorex_Core_Repository_RepoItemInfo_GetImage.md)
+- [Repository_RepoItemInfo_GetImage_1](M_Ranorex_Core_Repository_RepoItemInfo_GetImage_1.md)
+- [Repository_RepoItemInfo_GetMetaInfos](M_Ranorex_Core_Repository_RepoItemInfo_GetMetaInfos.md)
+- [Repository_RepoItemInfo_ToString](M_Ranorex_Core_Repository_RepoItemInfo_ToString.md)
+- [Repository_RepoItemInfo_WaitForAttributeContains](M_Ranorex_Core_Repository_RepoItemInfo_WaitForAttributeContains.md)
+- [Repository_RepoItemInfo_WaitForAttributeEqual](M_Ranorex_Core_Repository_RepoItemInfo_WaitForAttributeEqual.md)
+- [Repository_RepoItemInfo_WaitForAttributeNotContains](M_Ranorex_Core_Repository_RepoItemInfo_WaitForAttributeNotContains.md)
+- [Repository_RepoItemInfo_WaitForAttributeNotEqual](M_Ranorex_Core_Repository_RepoItemInfo_WaitForAttributeNotEqual.md)
+- [Repository_RepoItemInfo_WaitForExists](M_Ranorex_Core_Repository_RepoItemInfo_WaitForExists.md)
+- [Repository_RepoItemInfo_WaitForNotExists](M_Ranorex_Core_Repository_RepoItemInfo_WaitForNotExists.md)
+- [Repository_RepoItemInfo__ctor](M_Ranorex_Core_Repository_RepoItemInfo__ctor.md)
+- [Repository_RepoItemInfo__ctor_1](M_Ranorex_Core_Repository_RepoItemInfo__ctor_1.md)
+- [Repository_RepoItemInfo__ctor_2](M_Ranorex_Core_Repository_RepoItemInfo__ctor_2.md)
+
+## 属性 (17)
+
+- [Repository_RepoGenBaseFolder_AbsoluteBasePath](P_Ranorex_Core_Repository_RepoGenBaseFolder_AbsoluteBasePath.md)
+- [Repository_RepoGenBaseFolder_BasePath](P_Ranorex_Core_Repository_RepoGenBaseFolder_BasePath.md)
+- [Repository_RepoGenBaseFolder_BasePathString](P_Ranorex_Core_Repository_RepoGenBaseFolder_BasePathString.md)
+- [Repository_RepoGenBaseFolder_FolderElement](P_Ranorex_Core_Repository_RepoGenBaseFolder_FolderElement.md)
+- [Repository_RepoGenBaseFolder_FolderElementValid](P_Ranorex_Core_Repository_RepoGenBaseFolder_FolderElementValid.md)
+- [Repository_RepoGenBaseFolder_ParentFolder](P_Ranorex_Core_Repository_RepoGenBaseFolder_ParentFolder.md)
+- [Repository_RepoGenBaseFolder_SearchTimeout](P_Ranorex_Core_Repository_RepoGenBaseFolder_SearchTimeout.md)
+- [Repository_RepoGenBaseFolder_UseCache](P_Ranorex_Core_Repository_RepoGenBaseFolder_UseCache.md)
+- [Repository_RepoItemInfo_AbsolutePath](P_Ranorex_Core_Repository_RepoItemInfo_AbsolutePath.md)
+- [Repository_RepoItemInfo_Children](P_Ranorex_Core_Repository_RepoItemInfo_Children.md)
+- [Repository_RepoItemInfo_FullName](P_Ranorex_Core_Repository_RepoItemInfo_FullName.md)
+- [Repository_RepoItemInfo_Name](P_Ranorex_Core_Repository_RepoItemInfo_Name.md)
+- [Repository_RepoItemInfo_ParentFolder](P_Ranorex_Core_Repository_RepoItemInfo_ParentFolder.md)
+- [Repository_RepoItemInfo_Path](P_Ranorex_Core_Repository_RepoItemInfo_Path.md)
+- [Repository_RepoItemInfo_RobustPath](P_Ranorex_Core_Repository_RepoItemInfo_RobustPath.md)
+- [Repository_RepoItemInfo_SearchTimeout](P_Ranorex_Core_Repository_RepoItemInfo_SearchTimeout.md)
+- [Repository_RepoItemInfo_UseEnsureVisible](P_Ranorex_Core_Repository_RepoItemInfo_UseEnsureVisible.md)
+
+## 重载方法组 (6)
+
+- [Ranorex_Core_Repository_RepoGenBaseFolder__ctor](Overload_Ranorex_Core_Repository_RepoGenBaseFolder__ctor.md)
+- [Ranorex_Core_Repository_RepoItemInfo_CreateAdapter](Overload_Ranorex_Core_Repository_RepoItemInfo_CreateAdapter.md)
+- [Ranorex_Core_Repository_RepoItemInfo_CreateAdapters](Overload_Ranorex_Core_Repository_RepoItemInfo_CreateAdapters.md)
+- [Ranorex_Core_Repository_RepoItemInfo_Exists](Overload_Ranorex_Core_Repository_RepoItemInfo_Exists.md)
+- [Ranorex_Core_Repository_RepoItemInfo_GetImage](Overload_Ranorex_Core_Repository_RepoItemInfo_GetImage.md)
+- [Ranorex_Core_Repository_RepoItemInfo__ctor](Overload_Ranorex_Core_Repository_RepoItemInfo__ctor.md)
+
+## 其他 (4)
+
+- [Methods_T_Ranorex_Core_Repository_RepoGenBaseFolder](Methods_T_Ranorex_Core_Repository_RepoGenBaseFolder.md)
+- [Methods_T_Ranorex_Core_Repository_RepoItemInfo](Methods_T_Ranorex_Core_Repository_RepoItemInfo.md)
+- [Properties_T_Ranorex_Core_Repository_RepoGenBaseFolder](Properties_T_Ranorex_Core_Repository_RepoGenBaseFolder.md)
+- [Properties_T_Ranorex_Core_Repository_RepoItemInfo](Properties_T_Ranorex_Core_Repository_RepoItemInfo.md)
+
+---
+
+[返回 API 首页](../README.md)

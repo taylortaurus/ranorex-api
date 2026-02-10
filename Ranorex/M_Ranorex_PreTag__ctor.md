@@ -1,0 +1,19 @@
+# PreTag Constructor
+
+> **Summary:** Creates a new PreTag adapter instance. This constructor is used internally by the Ranorex Core Framework for performance issues!
+
+
+| | PreTag Constructor |
+|---|---|
+
+ 
+> **Summary:** Creates a new [PreTag](T_Ranorex_PreTag.md) adapter instance. This constructor is used internally by the Ranorex Core Framework for performance issues!
+ Namespace: Ranorex 
+ Assembly: Ranorex.Plugin.Web (in Ranorex.Plugin.Web.dll) Version: 10.7.0+git.0745daae Syntax 
+```csharp
+C#VBCopyprotected PreTag()Protected Sub New
+```
+
+ See Also 
+#### Reference
+ PreTag Class PreTag Overload Ranorex Namespace

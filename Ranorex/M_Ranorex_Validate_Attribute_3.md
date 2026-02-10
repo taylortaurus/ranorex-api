@@ -1,0 +1,46 @@
+# Validate.Attribute Method (Element, String, Object, String, Boolean)
+
+> **Summary:** Validates if the attribute of the specified element matches a specific value.
+
+
+| | ValidateAttribute Method (Element, String, Object, String, Boolean) |
+|---|---|
+
+ 
+> **Summary:** Validates if the attribute of the specified element matches a specific value.
+ Namespace: Ranorex 
+ Assembly: Ranorex.Core (in Ranorex.Core.dll) Version: 10.7.0+git.0745daae Syntax 
+```csharp
+C#VBCopypublic static bool Attribute(
+	Element element,
+	string name,
+	Object value,
+	string message,
+	bool exceptionOnFail
+)Public Shared Function Attribute ( 
+	element As Element,
+	name As String,
+	value As Object,
+	message As String,
+	exceptionOnFail As Boolean
+) As Boolean
+```
+
+ 
+#### Parameters
+ element Type: Ranorex.Core Element 
+ The element to validate. name Type: System String 
+ The name of the attribute to validate. value Type: System Object 
+ The value of the attribute to match. message Type: System String 
+ The message to log. " {0} " is replaced by the string representation of the element , " {1} " by the attribute name , " {2} " by the string representation of the actual attribute value (or " (not retrieved) " if the attribute could not be retrieved), and " {3} " by the string representation of the expected value . exceptionOnFail Type: System Boolean 
+ A value specifying if an exception should be thrown if the validation fails. 
+#### Return Value
+ Type: Boolean 
+ True if the attribute value matches the specified value ; otherwise false . Exceptions 
+| Exception | Condition |
+|---|---|
+| [ValidationException](T_Ranorex_ValidationException.md) | If the validation fails and exceptionOnFail is true . |
+
+ See Also 
+#### Reference
+ Validate Class Attribute Overload Ranorex Namespace

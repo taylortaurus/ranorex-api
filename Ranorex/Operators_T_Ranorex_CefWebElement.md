@@ -1,0 +1,17 @@
+# CefWebElement Type Conversions
+
+> **Summary:** Implicitly converts a string to an instance of this class by searching the root.
+
+
+| | CefWebElement Type Conversions |
+|---|---|
+
+ Operators 
+| | Name | Description |
+|---|---|---|
+| | [ (String to CefWebElement)](M_Ranorex_CefWebElement_op_Implicit_1.md) | Implicitly converts a string to an instance of this class by searching the root. |
+| | [ (Element to CefWebElement)](M_Ranorex_CefWebElement_op_Implicit.md) | Implicitly converts an [Element](../Ranorex.Core/T_Ranorex_Core_Element.md) to an instance of this class. |
+
+ Top See Also 
+#### Reference
+ CefWebElement Class Ranorex Namespace

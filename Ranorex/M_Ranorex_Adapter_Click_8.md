@@ -1,0 +1,29 @@
+# Adapter.Click Method (MouseButtons, Location)
+
+> **Summary:** Clicks on the adapter with the specified mouse buttons at a specific location location.
+
+
+| | AdapterClick Method (MouseButtons, Location) |
+|---|---|
+
+ 
+> **Summary:** Clicks on the adapter with the specified mouse buttons at a specific location location .
+ Namespace: Ranorex 
+ Assembly: Ranorex.Core (in Ranorex.Core.dll) Version: 10.7.0+git.0745daae Syntax 
+```csharp
+C#VBCopypublic void Click(
+	MouseButtons buttons,
+	Location location
+)Public Sub Click ( 
+	buttons As MouseButtons,
+	location As Location
+)
+```
+
+ 
+#### Parameters
+ buttons Type: System.Windows.Forms MouseButtons 
+ A bit-wise combination of MouseButtons values that specify the mouse buttons for this action. location Type: Ranorex Location 
+ The location to click at. Remarks If this method is invoked on a mobile element, Touch(Location) will be called internally and only the location argument will be considered. See Also 
+#### Reference
+ Adapter Class Click Overload Ranorex Namespace

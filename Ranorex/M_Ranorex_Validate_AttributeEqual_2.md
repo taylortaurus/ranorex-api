@@ -1,0 +1,46 @@
+# Validate.AttributeEqual Method (IElement, String, Object, String, Validate.Options)
+
+> **Summary:** Validates if the attribute of the specified element matches a specific value.
+
+
+| | ValidateAttributeEqual Method (IElement, String, Object, String, ValidateOptions) |
+|---|---|
+
+ 
+> **Summary:** Validates if the attribute of the specified element matches a specific value.
+ Namespace: Ranorex 
+ Assembly: Ranorex.Core (in Ranorex.Core.dll) Version: 10.7.0+git.0745daae Syntax 
+```csharp
+C#VBCopypublic static bool AttributeEqual(
+	IElement element,
+	string name,
+	Object value,
+	string message,
+	ValidateOptions options
+)Public Shared Function AttributeEqual ( 
+	element As IElement,
+	name As String,
+	value As Object,
+	message As String,
+	options As ValidateOptions
+) As Boolean
+```
+
+ 
+#### Parameters
+ element Type: Ranorex.Core IElement 
+ The element to validate. name Type: System String 
+ The name of the attribute to validate. value Type: System Object 
+ The value of the attribute to match. message Type: System String 
+ The message to log. " {0} " is replaced by the string representation of the element , " {1} " by the attribute name , " {2} " by the string representation of the actual attribute value (or " (not retrieved) " if the attribute could not be retrieved), and " {3} " by the string representation of the expected value . options Type: Ranorex Validate Options 
+ Additional Validate Options for this validation action. 
+#### Return Value
+ Type: Boolean 
+ True if the attribute value matches the specified value ; otherwise false . Exceptions 
+| Exception | Condition |
+|---|---|
+| [ValidationException](T_Ranorex_ValidationException.md) | If the validation fails and options .[ExceptionOnFail](P_Ranorex_Validate_Options_ExceptionOnFail.md) is true . |
+
+ See Also 
+#### Reference
+ Validate Class AttributeEqual Overload Ranorex Namespace
